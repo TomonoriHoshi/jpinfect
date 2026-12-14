@@ -33,7 +33,7 @@ prefecture_en <- c("Hokkaido", "Aomori", "Iwate", "Miyagi", "Akita", "Yamagata",
 #' sourced from the Japan Institute for Health Security (JIHS). The data is between
 #' 2001 and 2024.
 #'
-#' @format A data frame with 60048 rows and 420 columns.
+#' @format A data frame with 60,096 rows and 420 columns.
 #' \describe{
 #' \item{prefecture}{Case numbers for prefecture}
 #' \item{year}{Case numbers for year}
@@ -472,7 +472,7 @@ prefecture_en <- c("Hokkaido", "Aomori", "Iwate", "Miyagi", "Akita", "Yamagata",
 #' sourced from the Japan Institute for Health Security (JIHS).  The data ranges between
 #' 1999 and 2024.
 #'
-#' @format A data frame with 64416 rows and 319 columns.
+#' @format A data frame with 64,464 rows and 319 columns.
 #' \describe{
 #' \item{prefecture}{Case numbers for prefecture}
 #' \item{year}{Case numbers for year}
@@ -807,7 +807,7 @@ prefecture_en <- c("Hokkaido", "Aomori", "Iwate", "Miyagi", "Akita", "Yamagata",
 #' sourced from The Japan Institute for Health Security (JIHS).The specific date range
 #' provided are subject to updates.
 #'
-#' @format A data frame with 3360 rows and 180 columns.
+#' @format A data frame with 4,800 rows and 180 columns.
 #' \describe{
 #' \item{prefecture}{Case numbers for prefecture}
 #' \item{year}{Case numbers for year}

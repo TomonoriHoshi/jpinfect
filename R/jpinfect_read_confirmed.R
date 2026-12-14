@@ -130,7 +130,7 @@ jpinfect_read_confirmed <- function(path, type = NULL, ..., skip_size_check = FA
   if (is.null(sheet_range)) {
     if (year == 1999) {
       sheet_range <- 2:40
-    } else if (year %in% c(2004, 2009, 2015)) {
+    } else if (year %in% c(2004, 2009, 2015, 2020, 2026, 2032, 2037, 2043, 2048, 2054)) {
       sheet_range <- 2:54
     } else {
       sheet_range <- 2:53  # default range

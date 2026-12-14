@@ -1,7 +1,7 @@
 Package: jpinfect
 Type: Package
 Title: Acquiring and Processing Data from Japan Institute for Health Security
-Version: 2024.2026.40
+Version: 2024.2026.48
 Authors@R: c(
     person(
       "Tomonori", "Hoshi",
@@ -51,3 +51,4 @@ VignetteBuilder: knitr
 URL: https://github.com/TomonoriHoshi/jpinfect
 BugReports: https://github.com/TomonoriHoshi/jpinfect/issues
 Config/roxygen2/version: 8.1.0
+RoxygenNote: 7.3.3
